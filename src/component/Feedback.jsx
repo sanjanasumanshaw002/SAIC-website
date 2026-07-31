@@ -6,6 +6,7 @@ const Feedback = () => {
   const [anonymous, setAnonymous] = useState(false);
   const [graduationYear, setGraduationYear] = useState("");
   const [showYearMenu, setShowYearMenu] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
   return (
     <>
       <section className="min-h-screen w-full bg-black pt-[32vw] lg:pt-[13vw] pb-[10vw]">
@@ -203,9 +204,14 @@ const Feedback = () => {
             {/* Submit */}
             <button
               type="button"
-              className="bg-orange-200 text-black font-semibold rounded-full px-[9vw] py-[3vw] lg:px-[3vw] lg:py-[1vw] text-[4vw] lg:text-[1.2vw] transition duration-300 hover:bg-orange-100 hover:scale-105"
+              onClick={() => setSubmitted(true)}
+              className={`font-semibold rounded-full px-[9vw] py-[3vw] lg:px-[3vw] lg:py-[1vw] text-[4vw] lg:text-[1.2vw] transition duration-300 ${
+                submitted
+                  ? "bg-green-500 text-white"
+                  : "bg-orange-200 text-black hover:bg-orange-100 hover:scale-105"
+              }`}
             >
-              Submit Feedback
+              {submitted ? "Submitted ✓" : "Submit Feedback"}
             </button>
           </div>
         </div>
