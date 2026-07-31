@@ -74,6 +74,10 @@ const Navbar = () => {
               Contact
             </span>
           </Link>
+          <Link to="/feedback" className="hover:text-white">
+              Feedback
+            </Link>
+
         </div>
 
       {/* nitdgp Logo */}
@@ -132,6 +136,14 @@ const Navbar = () => {
               Contact
             </span>
           </Link>
+          <Link
+              to="/feedback"
+              onClick={() => setIsMenuOpen(false)}
+              className="py-[1vw]"
+            >
+              Feedback
+            </Link>
+
         </div>
       )}
 

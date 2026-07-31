@@ -5,7 +5,7 @@ import Team from "./component/Team";
 import Navbar from "./component/Navbar";
 import Revents from "./component/Revents";
 import Loading from "./component/Loading";
-
+import Feedback from "./component/Feedback";
 const App = () => {
  
 
@@ -17,6 +17,7 @@ const App = () => {
             <Route path="/" element={<Home />} />
             <Route path="/event" element={<Revents />} />
             <Route path="/team" element={<Team />} />
+            <Route path="/feedback" element={<Feedback />} />
           </Routes>
     </>
         
